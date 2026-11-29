@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Amali | Tejidos al crochet hechos a mano</title>
+  <meta name="description" content="Catálogo de Mi Amali: mantas de apego, tops, agarraderas y accesorios tejidos al crochet. Precios en pesos argentinos y consultas por WhatsApp.">
+  <meta name="theme-color" content="#eadfcb">
+  <meta property="og:title" content="Mi Amali | Tejidos al crochet">
+  <meta property="og:description" content="Tejidos al crochet hechos a mano. Mirá el catálogo y consultá por WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#catalogo">Ir al catálogo</a>
+
+  <header class="cabecera">
+    <div class="cabecera__fila">
+      <a class="marca-chica" href="#inicio" aria-label="Mi Amali, ir al inicio">Mi Amali</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-pedir">Cómo pedir</a>
+      </nav>
+      <a class="boton boton--chico" id="wa-cabecera" href="#" target="_blank" rel="noopener">Escribinos</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="portada">
+      <div class="portada__texto">
+        <h1 class="marca">Mi Amali</h1>
+        <svg class="puntada" viewBox="0 0 360 14" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M2 7 H358" />
+        </svg>
+        <p class="portada__lema">Tejidos al crochet, hechos a mano.</p>
+        <p class="portada__bajada">Mantas de apego, tops, agarraderas y accesorios. Mirá el catálogo y consultá por WhatsApp por el que más te guste.</p>
+        <div class="portada__acciones">
+          <a class="boton" href="#catalogo">Ver el catálogo</a>
+          <a class="boton boton--claro" id="wa-portada" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+      <div class="portada__fotos" id="portada-fotos" aria-hidden="true"></div>
+    </section>
+
+    <section class="catalogo" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="catalogo__cabeza">
+        <h2 id="titulo-catalogo">Catálogo</h2>
+        <p>Precios en pesos argentinos. Tocá una foto para verla más grande.</p>
+      </div>
+      <div class="grilla" id="grilla">
+        <p class="vacio" id="vacio" hidden>Todavía no hay productos cargados. Volvé pronto.</p>
+      </div>
+    </section>
+
+    <section class="pedir" id="como-pedir" aria-labelledby="titulo-pedir">
+      <h2 id="titulo-pedir">Cómo pedir</h2>
+      <ol class="pasos">
+        <li>
+          <h3>Elegí tu producto</h3>
+          <p>Mirá las fotos y el precio de cada pieza.</p>
+        </li>
+        <li>
+          <h3>Tocá “Consultar”</h3>
+          <p>Se abre WhatsApp con el mensaje ya escrito.</p>
+        </li>
+        <li>
+          <h3>Coordinamos por ahí</h3>
+          <p>Te respondemos con colores, medidas y forma de entrega.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="pie__marca">Mi Amali</p>
+    <p>Tejidos al crochet hechos a mano.</p>
+    <p><a id="wa-pie" href="#" target="_blank" rel="noopener">WhatsApp <span id="wa-numero"></span></a></p>
+    <p class="pie__nota">Los precios pueden cambiar. Consultá disponibilidad antes de pedir.</p>
+  </footer>
+
+  <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+    <div class="visor__caja">
+      <button class="visor__cerrar" type="button" id="visor-cerrar" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+      <div class="visor__fotos">
+        <div class="visor__principal">
+          <button class="visor__flecha visor__flecha--ant" type="button" id="visor-ant" aria-label="Foto anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
+          </button>
+          <img id="visor-img" alt="">
+          <button class="visor__flecha visor__flecha--sig" type="button" id="visor-sig" aria-label="Foto siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
+          </button>
+        </div>
+        <div class="visor__minis" id="visor-minis"></div>
+      </div>
+      <div class="visor__info">
+        <h3 id="visor-titulo"></h3>
+        <p class="visor__precio" id="visor-precio"></p>
+        <p class="visor__desc" id="visor-desc"></p>
+        <a class="boton boton--ancho" id="visor-wa" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="datos/productos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

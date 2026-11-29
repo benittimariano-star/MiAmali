@@ -1,0 +1,49 @@
+{
+  "config": {
+    "marca": "Mi Amali",
+    "whatsapp": "543454127398",
+    "moneda": "ARS",
+    "destacados": [
+      "manta-de-apego-1",
+      "portacelular",
+      "manta-de-apego-2"
+    ]
+  },
+  "orden": [],
+  "productos": {
+    "manta-de-apego-1": {
+      "descripcion": "Manta de apego redonda con muñeco tejido, en tonos rosa y blanco.",
+      "foco": [
+        0.5,
+        0.45
+      ]
+    },
+    "manta-de-apego-2": {
+      "descripcion": "Manta de apego con gatito tejido, en lila con borde blanco.",
+      "foco": [
+        0.5,
+        0.3
+      ]
+    },
+    "agarraderas": {
+      "descripcion": "Agarraderas de cocina en forma de frutas, tejidas en colores vivos.",
+      "completa": true
+    },
+    "portacelular": {
+      "descripcion": "Funda portacelular con botón y flores tejidas aplicadas."
+    },
+    "top-hilo": {
+      "descripcion": "Top de hilo con granny squares y flecos."
+    },
+    "top-tejido": {
+      "descripcion": "Top cuadrado con lazos y borlas para atar."
+    },
+    "top-gorro": {
+      "descripcion": "Conjunto de top calado con botones y gorro a tono.",
+      "foco": [
+        0.5,
+        0.55
+      ]
+    }
+  }
+}
