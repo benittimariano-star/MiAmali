@@ -5,12 +5,13 @@
   --papel-claro: #f3ebdc;
   --hueso: #fffcf5;
   --lino: #d6c6a8;
-  --lino-oscuro: #b9a67f;
+  --lino-oscuro: #b89a5c;   /* dorado del aro del logo */
   --tinta: #3a2e28;
   --tinta-suave: #6b5b50;
-  --azul: #3d5468;
-  --verde: #3e6b4e;
-  --verde-oscuro: #2f5340;
+  --azul: #2f5d4c;          /* verde eucalipto oscuro (textos y acentos) */
+  --verde: #3b7360;          /* botones */
+  --verde-oscuro: #2c5846;
+  --hoja: #6fae94;           /* verde claro de las hojas del logo */
 
   --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
   --sans: "Jost", "Century Gothic", "Trebuchet MS", sans-serif;
@@ -77,9 +78,11 @@ h1, h2, h3, p { margin: 0; }
   display: flex; align-items: center; gap: 28px;
 }
 .marca-chica {
+  display: flex; align-items: center; gap: 10px;
   font: 600 1.45rem/1 var(--serif); letter-spacing: .01em;
   text-decoration: none; margin-right: auto;
 }
+.logo-chico { width: 44px; height: 44px; border-radius: 50%; box-shadow: 0 0 0 2px var(--hueso), 0 0 0 3px var(--lino-oscuro); }
 .nav { display: flex; gap: 26px; }
 .nav a { text-decoration: none; font-weight: 500; padding: 6px 0; border-bottom: 2px solid transparent; }
 .nav a:hover { border-bottom-color: var(--azul); }
@@ -114,7 +117,14 @@ h1, h2, h3, p { margin: 0; }
 .portada__bajada { margin-top: 16px; max-width: 44ch; color: var(--tinta-suave); }
 .portada__acciones { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
 
+.portada__visual { position: relative; }
 .portada__fotos { position: relative; min-height: 440px; }
+.sello {
+  position: absolute; z-index: 5; right: -6px; bottom: -40px;
+  width: 190px; height: 190px; border-radius: 50%;
+  box-shadow: 0 0 0 6px var(--hueso), 0 0 0 7.5px var(--lino-oscuro), 0 14px 28px -10px rgba(58, 46, 40, .55);
+  transform: rotate(-6deg);
+}
 .foto-marco {
   position: absolute; margin: 0;
   background: var(--hueso); padding: 10px 10px 10px;
@@ -240,6 +250,11 @@ h2 {
   text-align: center; padding: 48px 24px 56px;
 }
 .pie p + p { margin-top: 6px; }
+.pie__logo {
+  display: block;
+  width: 120px; height: 120px; margin: 0 auto 14px; border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--tinta), 0 0 0 5.5px var(--lino-oscuro);
+}
 .pie__marca { font: 600 2rem/1 var(--serif); color: var(--hueso); margin-bottom: 10px; }
 .pie a { text-underline-offset: 4px; }
 .pie__nota { margin-top: 22px; font-size: .9rem; opacity: .75; }
@@ -289,7 +304,9 @@ h2 {
 /* ---------- Pantallas chicas ---------- */
 @media (max-width: 860px) {
   .portada { grid-template-columns: 1fr; padding: 40px 20px 56px; gap: 40px; }
-  .portada__fotos { min-height: 400px; max-width: 460px; width: 100%; margin: 0 auto; }
+  .portada__visual { max-width: 460px; width: 100%; margin: 0 auto; }
+  .portada__fotos { min-height: 400px; }
+  .sello { width: 138px; height: 138px; right: -4px; bottom: -28px; }
   .pasos { grid-template-columns: 1fr; }
   .visor__caja { grid-template-columns: 1fr; }
   .visor__info { padding: 22px 22px 26px; }

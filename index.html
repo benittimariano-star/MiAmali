@@ -9,7 +9,7 @@
   <meta property="og:title" content="Mi Amali | Tejidos al crochet">
   <meta property="og:description" content="Tejidos al crochet hechos a mano. Mirá el catálogo y consultá por WhatsApp.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,7 +20,10 @@
 
   <header class="cabecera">
     <div class="cabecera__fila">
-      <a class="marca-chica" href="#inicio" aria-label="Mi Amali, ir al inicio">Mi Amali</a>
+      <a class="marca-chica" href="#inicio" aria-label="Mi Amali, ir al inicio">
+        <img class="logo-chico" src="img/logo/logo-chico.webp" width="44" height="44" alt="">
+        <span>Mi Amali</span>
+      </a>
       <nav class="nav" aria-label="Principal">
         <a href="#catalogo">Catálogo</a>
         <a href="#como-pedir">Cómo pedir</a>
@@ -43,7 +46,10 @@
           <a class="boton boton--claro" id="wa-portada" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
         </div>
       </div>
-      <div class="portada__fotos" id="portada-fotos" aria-hidden="true"></div>
+      <div class="portada__visual">
+        <div class="portada__fotos" id="portada-fotos" aria-hidden="true"></div>
+        <img class="sello" src="img/logo/logo.webp" width="720" height="720" alt="Logo de Tejidos Mi Amali">
+      </div>
     </section>
 
     <section class="catalogo" id="catalogo" aria-labelledby="titulo-catalogo">
@@ -76,6 +82,7 @@
   </main>
 
   <footer class="pie">
+    <img class="pie__logo" src="img/logo/logo.webp" width="720" height="720" alt="Logo de Tejidos Mi Amali" loading="lazy">
     <p class="pie__marca">Mi Amali</p>
     <p>Tejidos al crochet hechos a mano.</p>
     <p><a id="wa-pie" href="#" target="_blank" rel="noopener">WhatsApp <span id="wa-numero"></span></a></p>

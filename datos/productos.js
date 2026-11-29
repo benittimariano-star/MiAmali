@@ -8,7 +8,8 @@ window.MI_AMALI = {
       "manta-de-apego-1",
       "portacelular",
       "manta-de-apego-2"
-    ]
+    ],
+    "url": "https://TU-USUARIO.github.io/mi-amali/"
   },
   "productos": [
     {
